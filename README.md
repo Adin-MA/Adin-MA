@@ -1,6 +1,8 @@
 # ~/Mustafa_Adinata
 
-Computer Science student learning, building, breaking things.
+ Informatics student learning, building, breaking things.
+
+---
 
 ## 🧩 whoami
 
@@ -8,9 +10,13 @@ Computer Science student learning, building, breaking things.
 $ whoami
 
 Mustafa Adinata
-Computer Science student from Indonesia.
-Interested in cybersecurity, systems, networking,
-and anything that makes computers do weird things.
+Informatics student from Indonesia.
+
+Interested in cybersecurity, Linux systems,
+networking, and security operations.
+Currently exploring how systems work,
+how they fail, and how to secure them.
+
 ```
 
 ---
@@ -18,12 +24,59 @@ and anything that makes computers do weird things.
 ## ⚙️ tech_stack.sh
 
 ```python
-skills = {
-    "languages": ["Python", "Java", "JavaScript"],
-    "systems": ["Linux", "Networking"],
-    "interests": ["Cybersecurity", "Backend", "Automation"]
+tech_stack = {
+    "programming": ["Python", "Bash"],
+    "systems": ["Linux", "Windows"],
+    "security": ["Wazuh SIEM", "Auditd", "Log Analysis"],
+    "networking": ["TCP/IP", "Networking Fundamentals"],
+    "interests": [
+        "Blue Team",
+        "Security Operations",
+        "Threat Detection",
+        "Automation"
+    ]
 }
 ```
+
+---
+
+## 🧪 featured_projects.exe
+
+```bash
+$ ./wazuh_soc_lab.exe
+
+[PROJECT] Wazuh SOC Lab
+[STATUS]  Available
+
+A hands-on Security Operations homelab built around Wazuh SIEM, focusing on security monitoring, threat detection, log analysis,
+and automated alerting.
+
+[LINK] https://github.com/Adin-MA/Wazuh-SOC-Lab
+```
+
+```bash
+$ ./auditd_event_normalizer.exe
+
+[PROJECT] Auditd Log Normalizer
+[STATUS]  Coming Soon
+
+A supporting component for the Wazuh SOC Lab, designed to normalize Auditd logs as part of the data processing pipeline
+for future session analysis.
+```
+
+```bash
+$ ./session_risk_engine.exe
+
+[PROJECT] Session Engine Scoring
+[STATUS]  In Development
+
+The core of an ongoing SIEM development project, focused on analyzing security events and evaluating session activity through
+structured scoring mechanisms.
+```
+
+
+
+---
 
 ## 📈 github.exe
 <div align="center">
@@ -47,15 +100,16 @@ skills = {
 ## ☕ fun_fact.txt
 
 ```txt
-I probably spent more time fixing Linux problems
-than actually using Linux.
+I probably spent more time troubleshooting my homelab
+than actually using it.
 ```
 
 ---
 
-## 🌐 contact_me.sh
+## 🌐 ontact_me.sh
 
 - GitHub: [@Adin-MA](https://github.com/Adin-MA)
+- Gmail: [mustafaadinata18@gmail.com](mailto:mustafaadinata18@gmail.com)
 - LinkedIn: [@Mustafa Adinata](https://www.linkedin.com/in/mustafa-adinata-05221a333/)
 
 ---
