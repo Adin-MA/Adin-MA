@@ -48,8 +48,8 @@ $ ./wazuh_soc_lab.exe
 [PROJECT] Wazuh SOC Lab
 [STATUS]  Available
 
-A hands-on Security Operations homelab built around Wazuh SIEM, focusing on security monitoring, threat detection, log analysis,
-and automated alerting.
+A hands-on Security Operations homelab built around Wazuh SIEM, focusing on security monitoring, threat detection,
+log analysis, and automated alerting.
 
 [LINK] https://github.com/Adin-MA/Wazuh-SOC-Lab
 ```
@@ -70,8 +70,8 @@ $ ./session_risk_engine.exe
 [PROJECT] Session Engine Scoring
 [STATUS]  In Development
 
-The core of an ongoing SIEM development project, focused on analyzing security events and evaluating session activity through
-structured scoring mechanisms.
+The core of an ongoing SIEM development project, focused on analyzing security events and evaluating session activity
+through structured scoring mechanisms.
 ```
 
 
