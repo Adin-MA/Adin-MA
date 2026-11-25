@@ -43,7 +43,7 @@ tech_stack = {
 ## 🧪 featured_projects.exe
 
 ```bash
-$ ./wazuh_soc_lab.exe
+$ ./wazuh_soc_homelab.exe
 
 [PROJECT] Wazuh SOC Lab
 [STATUS]  Available
@@ -51,7 +51,7 @@ $ ./wazuh_soc_lab.exe
 A hands-on Security Operations homelab built around Wazuh SIEM, focusing on security monitoring, threat detection,
 log analysis, and automated alerting.
 
-[LINK] https://github.com/Adin-MA/Wazuh-SOC-Lab
+[LINK] https://github.com/Adin-MA/Wazuh-SOC-HomeLab
 ```
 
 ```bash
