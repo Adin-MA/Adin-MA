@@ -106,7 +106,7 @@ than actually using it.
 
 ---
 
-## 🌐 ontact_me.sh
+## 🌐 Contact_me.sh
 
 - GitHub: [@Adin-MA](https://github.com/Adin-MA)
 - Gmail: [mustafaadinata18@gmail.com](mailto:mustafaadinata18@gmail.com)
