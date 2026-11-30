@@ -109,7 +109,7 @@ than actually using it.
 ## 🌐 contact_me.sh
 
 - GitHub: [@Adin-MA](https://github.com/Adin-MA)
-- Gmail: [mustafaadinata18@gmail.com](mailto:mustafaadinata18@gmail.com)
+- Gmail: [@mustafaadinata18@gmail.com](mailto:mustafaadinata18@gmail.com)
 - LinkedIn: [@Mustafa Adinata](https://www.linkedin.com/in/mustafa-adinata-05221a333/)
 
 ---
