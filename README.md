@@ -58,10 +58,12 @@ log analysis, and automated alerting.
 $ ./auditd_event_normalizer.exe
 
 [PROJECT] Auditd Log Normalizer
-[STATUS]  Coming Soon
+[STATUS]  Avaiable
 
 A supporting component for the Wazuh SOC Lab, designed to normalize Auditd logs as part of the data processing pipeline
 for future session analysis.
+
+[LINK] https://github.com/Adin-MA/Auditd-Event-Normalizer
 ```
 
 ```bash
